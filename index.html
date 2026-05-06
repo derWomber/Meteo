@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script src="script.js" defer></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.10/css/weather-icons.min.css"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="searchbar">
+        <div id="searchButton">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            height="24px"
+            viewBox="0 -960 960 960"
+            width="30px"
+            fill="var(--accent)"
+          >
+            <path
+              d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"
+            />
+          </svg>
+        </div>
+        <input
+          type="text"
+          placeholder="SEARCH LOCATION"
+          id="input"
+          autocomplete="off"
+        />
+      </div>
+      <button id="darkModusButton" class="darkmode">☾</button>
+    </nav>
+
+    <div class="main-info">
+      <div class="important-info">
+        <div class="location">
+          <h3>CURRENT CONDITIONS · <span id="exactLocation"></span></h3>
+        </div>
+
+        <div class="container">
+          <div class="symbol weather-icon-main" id="symbol">
+            <i class="wi wi-day-sunny"></i>
+          </div>
+
+          <h1 class="main-temp" id="mainTemp">12°</h1>
+
+          <h4 id="description" class="description">SUNNY</h4>
+        </div>
+      </div>
+
+      <div class="suplimentairy-info">
+        <div class="item">
+          <h3>Humidity</h3>
+          <h3 id="humidity"></h3>
+        </div>
+        <div class="item">
+          <h3>Wind</h3>
+          <h3 id="wind"></h3>
+        </div>
+        <div class="item">
+          <h3>Visibility</h3>
+          <h3 id="visibility"></h3>
+        </div>
+        <div class="item" id="P">
+          <h3>Pressure</h3>
+          <h3 id="pressure"></h3>
+        </div>
+        <div class="item-btn">
+          <button class="full-report" id="fullReportButton">
+            VIEW DETAILED REPORT
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
