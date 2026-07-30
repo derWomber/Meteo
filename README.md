@@ -1,6 +1,6 @@
 # Weather App 🌤️
 
-**[🌐 Live Demo → weather.beddouch.de](https://weather.beddouch.de)**
+**[🌐 Live Demo → meteo.beddouch.de](https://meteo.beddouch.de)**
 
 ---
 
